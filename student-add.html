@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Student Add</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.snow.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.bubble.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    .card:hover {
+      box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header fixed-top d-flex align-items-center">
+
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <img src="assets/img/i-cats logo.png" alt="i-cats logo">
+        <span class="d-none d-lg-block">I-CATS MIRI</span>
+      </a>
+      <i class="bi bi-list toggle-sidebar-btn"></i>
+    </div><!-- End Logo -->
+
+    <nav class="header-nav ms-auto">
+      <ul class="d-flex align-items-center">
+        <li class="nav-item dropdown">
+        </li><!-- End Notification Nav -->
+
+        <li class="nav-item pe-3">
+          <a class="nav-link nav-profile d-flex align-items-center pe-0">
+            <img src="assets/img/profile-img.jpg" alt="Profile" class="rounded-circle">
+            <span class="d-none d-md-block ps-2">K. Anderson</span>
+          </a>
+        </li><!-- End Profile Nav -->
+      </ul>
+    </nav><!-- End Icons Navigation -->
+
+  </header><!-- End Header -->
+  
+
+  <!-- ======= Sidebar ======= -->
+  <aside id="sidebar" class="sidebar">
+
+    <ul class="sidebar-nav" id="sidebar-nav">
+
+      <li class="nav-item">
+        <a class="nav-link active" href="index.html">
+          <i class="bi bi-grid"></i>
+          <span>Dashboard</span>
+        </a>
+      </li><!-- End Dashboard Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" data-bs-target="#stud-nav" data-bs-toggle="collapse" href="#">
+          <i class="bi bi-person"></i><span>Student</span><i class="bi bi-chevron-down ms-auto"></i>
+        </a>
+        <ul id="stud-nav" class="nav-content collapse show" data-bs-parent="#sidebar-nav">
+          <li>
+            <a class="active" href="student-add.html">
+              <i class="bi bi-circle"></i><span>Student Add</span>
+            </a>
+          </li>
+          <li>
+            <a href="student-view.html">
+              <i class="bi bi-circle"></i><span>Student View</span>
+            </a>
+          </li>
+        </ul>
+      </li><!-- End Student Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" data-bs-target="#lect-nav" data-bs-toggle="collapse" href="#">
+          <i class="bi bi-person-workspace"></i><span>Lecturer</span><i class="bi bi-chevron-down ms-auto"></i>
+        </a>
+        <ul id="lect-nav" class="nav-content collapse " data-bs-parent="#sidebar-nav">
+          <li>
+            <a href="lecturer-add.html">
+              <i class="bi bi-circle"></i><span>Lecturer Add</span>
+            </a>
+          </li>
+          <li>
+            <a href="lecturer-view.html">
+              <i class="bi bi-circle"></i><span>Lecturer View</span>
+            </a>
+          </li>
+        </ul>
+      </li><!-- End Lecturer Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" data-bs-target="#subject-nav" data-bs-toggle="collapse" href="#">
+          <i class="bi bi-book"></i><span>Subject</span><i class="bi bi-chevron-down ms-auto"></i>
+        </a>
+        <ul id="subject-nav" class="nav-content collapse " data-bs-parent="#sidebar-nav">
+          <li>
+            <a href="subject-add.html">
+              <i class="bi bi-circle"></i><span>Subject Add</span>
+            </a>
+          </li>
+          <li>
+            <a href="subject-view.html">
+              <i class="bi bi-circle"></i><span>Subject View</span>
+            </a>
+          </li>
+        </ul>
+      </li><!-- End Subject Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" data-bs-target="#result-nav" data-bs-toggle="collapse" href="#">
+          <i class="bi bi-pen"></i><span>Result</span><i class="bi bi-chevron-down ms-auto"></i>
+        </a>
+        <ul id="result-nav" class="nav-content collapse " data-bs-parent="#sidebar-nav">
+          <li>
+            <a href="grade.html">
+              <i class="bi bi-circle"></i><span>Grading</span>
+            </a>
+          </li>
+          <li>
+            <a href="result.html">
+              <i class="bi bi-circle"></i><span>Overall Result View</span>
+            </a>
+          </li>
+        </ul>
+      </li><!-- End Result Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="performance.html">
+          <i class="bi bi-bar-chart"></i>
+          <span>Performance</span>
+        </a>
+      </li><!-- End Peformance Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="transcript.html">
+          <i class="bi bi-newspaper"></i>
+          <span>Transcript</span>
+        </a>
+      </li><!-- End Transcript Nav -->
+
+      <div class="side-bottom">
+        <li class="nav-heading">Pages</li>
+
+        <li class="nav-item">
+          <a class="nav-link collapsed" href="pages-register.html">
+            <i class="bi bi-card-list"></i>
+            <span>Register</span>
+          </a>
+        </li><!-- End Register Page Nav -->
+
+        <li class="nav-item-bottom">
+          <a class="nav-link collapsed" href="pages-login.html">
+            <i class="bi bi-box-arrow-in-right"></i>
+            <span>Logout</span>
+          </a>
+        </li><!-- End Login Page Nav -->
+      </div>
+
+    </ul>
+
+  </aside><!-- End Sidebar-->
+
+  <main id="main" class="main">
+
+    <div class="row" >
+      <div class="col-md-6">
+        <div class="pagetitle">
+          <h1>Student Add</h1>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-md-end">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="index.html">Students</a></li>
+            <li class="breadcrumb-item active"><a href="student-add.html">Student Add</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <div class="card">
+        <div class="card-body">
+
+          <!-- New Student Form -->
+          <form >
+            <div class="card-title">Academic Information</div>
+            <div class="row mb-3">
+                <label for="program" class="col-sm-2 col-form-label">Program</label>
+                <div class="col-sm-6">
+                  <select class="form-select" id="program">
+                    <option selected>Select a program</option>
+                    <option value="cee">Certificate in Electrical and Electronic Engineering</option>
+                    <option value="hnd">Certificate in Electrical and Electronic Engineering</option>
+                  </select>
+                </div>
+                <label for="intake" class="col-sm-1 col-form-label">Intake</label>
+                <div class="col-sm-3">
+                  <input type="month" class="form-control">
+                </div>
+                
+            </div>
+
+            <div class="card-title">Student Information</div>
+            <div class="row mb-3">
+              <label for="FullName" class="col-sm-2 col-form-label">Full Name</label>
+              <div class="col-sm-6">
+                <input type="text" class="form-control">
+              </div>
+              <label for="gender" class="col-sm-1 col-form-label">Gender</label>
+                <div class="col-sm-3">
+                  <select class="form-select" id="program">
+                    <option selected>Select gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                  </select>
+                </div>
+              
+            </div>
+
+            <div class="row mb-3">
+                <label for="NRIC" class="col-sm-2 col-form-label">NRIC</label>
+                <div class="col-sm-6">
+                  <input type="text" class="form-control">
+                </div>
+                <label for="student_id" class="col-sm-1 col-form-label">ID</label>
+                <div class="col-sm-3">
+                  <input type="number" class="form-control">
+                </div>
+                
+            </div>
+            
+            <div class="card-title">Contact Details</div>
+            <div class="row mb-3">
+                <label for="stud_email_address" class="col-sm-2 col-form-label">Email Address</label>
+                <div class="col-sm-6">
+                    <input type="email" class="form-control">
+                </div>
+                <label for="NoHP" class="col-sm-1 col-form-label">No. HP</label>
+                <div class="col-sm-3">
+                    <input type="number" class="form-control">
+                </div>
+            </div>
+
+            <!-- <div class="row mb-3">
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary">Done</button>
+              </div>
+            </div>-->
+
+            <div class="row mb-3">
+              <div class="text-center">
+                <button type="Submit" class="btn btn-primary" onclick="myFunction()">Done</button>
+              </div>
+            </div>
+
+          </form><!-- End Student Form -->
+        </div>
+      </div>
+
+
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="footer">
+    <div class="copyright">
+      &copy; Copyright <strong><span>i-CATS Miri</span></strong>. All Rights Reserved
+    </div>
+    <div class="credits">
+     Designed by <a href="https://icats.edu.my/2.0/">i-CATS Miri</a>
+    </div>
+  </footer><!-- End Footer -->
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/chart.js/chart.umd.js"></script>
+  <script src="assets/vendor/echarts/echarts.min.js"></script>
+  <script src="assets/vendor/quill/quill.min.js"></script>
+  <script src="assets/vendor/simple-datatables/simple-datatables.js"></script>
+  <script src="assets/vendor/tinymce/tinymce.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    function myFunction() {
+      alert("Register Successful!");
+    }
+  </script>
+
+</body>
+
+</html>
